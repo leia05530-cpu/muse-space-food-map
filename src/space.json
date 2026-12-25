@@ -1,0 +1,8 @@
+{
+  "description": "餐厅收藏城市菜系想去去过探店",
+  "entry": "client/dist/index.html",
+  "name": "美食收藏地图",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "food-map"
+}

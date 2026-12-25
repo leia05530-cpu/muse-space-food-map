@@ -1,0 +1,25 @@
+{
+  "spec": "1",
+  "name": "美食收藏地图",
+  "version": "1.0.0",
+  "category": "生活",
+  "tags": [
+    "美食收藏",
+    "餐厅地图",
+    "探店打卡",
+    "随机选店"
+  ],
+  "summary": "餐厅按城市菜系收藏，想去去过纠结抽一家",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}
